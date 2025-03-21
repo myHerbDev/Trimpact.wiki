@@ -106,8 +106,8 @@ This project is licensed under the MIT License. Please take a look at the [LICEN
 
 ## Contact
 For any questions or support, please get in touch with us at:
-- Email: support@myherb.com
-- Website: [myHerb](https://myherb.com)
+- Email: myherb.contact@gmail.com
+- Website: [myHerb](https://myherb.co.il)
 
 Follow us on social media:
 - [Facebook](https://facebook.com/myherb.co.il)
