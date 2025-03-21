@@ -112,4 +112,4 @@ For any questions or support, please get in touch with us at:
 Follow us on social media:
 - [Facebook](https://facebook.com/myherb.co.il)
 - [Twitter](https://x.com/@myherb1)
-- [Instagram](https://instagram.com/myherb.co.il
+- [Instagram](https://instagram.com/myherb.co.il)
